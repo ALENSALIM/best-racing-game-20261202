@@ -1,8 +1,8 @@
 # Cliffside Circuit
 
 [![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![rank](https://make.fun/badge/best-racing-game-20261202-2000/ALENSALIM/cliffside-circuit/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![reward](https://make.fun/badge/best-racing-game-20261202-2000/ALENSALIM/cliffside-circuit/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/ALENSALIM/best-racing-game-20261202/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/ALENSALIM/best-racing-game-20261202/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
 
 An original top-down 2D racing game. Drive the **Aurelia GT**, a sunset-orange
 single-seater, on the **Sunset Coast Circuit**: a cliffside loop above a blue
